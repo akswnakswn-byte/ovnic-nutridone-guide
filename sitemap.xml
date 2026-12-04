@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/ovnic.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/ovnic_01_hula.jpg</image:loc>
+      <image:title>오브닉 스프링 훌라후프 다이어트 홈트레이닝</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/ovnic_02_thumb_brace.jpg</image:loc>
+      <image:title>오브닉 엄지손가락 보호대 손목 지지대</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/ovnic_03_dial_wrist.jpg</image:loc>
+      <image:title>오브닉 다이얼 와이어 압박조절 손목아대</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/ovnic_04_cordless_rope.jpg</image:loc>
+      <image:title>오브닉 줄없는 무선 줄넘기</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/nutridone.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/denti_01.jpg</image:loc>
+      <image:title>뉴트리던 덴티클리어 구강 유래 유산균 600mg×120정</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/denti_02.jpg</image:loc>
+      <image:title>뉴트리던 특허유산균 3종 안내 카드</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/denti_03.jpg</image:loc>
+      <image:title>뉴트리던 덴티클리어 패키지</image:title>
+    </image:image>
+  </url>
+</urlset>
