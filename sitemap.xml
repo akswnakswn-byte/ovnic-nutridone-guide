@@ -3,18 +3,18 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/ovnic.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
       <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/ovnic_01_hula.jpg</image:loc>
-      <image:title>오브닉 스프링 훌라후프 다이어트 홈트레이닝</image:title>
+      <image:title>오브닉 스프링 훌라후프 홈트레이닝</image:title>
     </image:image>
     <image:image>
       <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/ovnic_02_thumb_brace.jpg</image:loc>
@@ -31,7 +31,7 @@
   </url>
   <url>
     <loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/nutridone.html</loc>
-    <lastmod>2026-12-04</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -40,11 +40,29 @@
     </image:image>
     <image:image>
       <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/denti_02.jpg</image:loc>
-      <image:title>뉴트리던 특허유산균 3종 안내 카드</image:title>
+      <image:title>뉴트리던 구강특허유산균 3종 안내 카드</image:title>
     </image:image>
     <image:image>
       <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/denti_03.jpg</image:loc>
       <image:title>뉴트리던 덴티클리어 패키지</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/berberine.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <image:image>
+      <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/berberine_01.jpg</image:loc>
+      <image:title>뉴트리던 베르베린 600 밸런스 600mg×120정 용기와 패키지</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/berberine_02.jpg</image:loc>
+      <image:title>뉴트리던 베르베린 600 밸런스 패키지와 베르베린 밸런스 복합물 99% 표시</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://akswnakswn-byte.github.io/ovnic-nutridone-guide/assets/berberine_03.jpg</image:loc>
+      <image:title>뉴트리던 베르베린 600 밸런스 용기 구성과 HACCP 인증 표시</image:title>
     </image:image>
   </url>
 </urlset>
